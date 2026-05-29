@@ -1,0 +1,8 @@
+include LICENSE
+include README.md
+include CHANGELOG.md
+include pyproject.toml
+recursive-include termplotx py.typed
+recursive-include examples *.py *.csv *.json
+graft tests
+global-exclude __pycache__ *.py[cod]
